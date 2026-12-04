@@ -1,6 +1,6 @@
 # eks-cis-cluster-baseline
 
-InSpec profile to validate the secure configuration of AWS EKS, against Cluster requirements under [CIS](https://www.cisecurity.org/cis-benchmarks/)'s CIS Amazon Elastic Kubernetes Service (EKS) Benchmark version 1.0.1 and 1.3.0*.
+InSpec profile with tests mapped to the [CIS Amazon Elastic Kubernetes Service (EKS) Benchmark](https://www.cisecurity.org/cis-benchmarks/). Note that the execution of this profile does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
 
 *for 4.2.x requirements
 
